@@ -1,7 +1,7 @@
 {
   "source": "Air China PhoenixMiles",
   "referenceRoute": "PEK-SHA",
-  "referenceDate": "2026-11-23",
+  "referenceDate": "2026-11-30",
   "airlines": {
     "NZ": [
       {
@@ -89,7 +89,7 @@
         "rate": "200%"
       },
       {
-        "subClassName": "C/D",
+        "subClassName": "D/C",
         "rate": "150%"
       },
       {
@@ -97,11 +97,11 @@
         "rate": "125%"
       },
       {
-        "subClassName": "B/Q/H/M/Y",
+        "subClassName": "B/M/Q/H/Y",
         "rate": "100%"
       },
       {
-        "subClassName": "K/S/T",
+        "subClassName": "T/K/S",
         "rate": "75%"
       },
       {
